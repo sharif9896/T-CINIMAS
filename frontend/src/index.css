@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+body{
+  background-color:black;
+  color:white;
+}
+a.active hr {
+  display: block;
+}
+::-webkit-scrollbar {
+  display: none;
+} 
+.hove:hover{
+  color:orangered;
+}
+.bor{
+  border-radius:5px;
+  border:1px solid white;
+}
+.bg{
+  background-color: darkred;
+}
+.bg-orangered{
+  background-color:orangered;
+  cursor:pointer;
+  border-radius:8px;
+}
+.bg-orangered:hover{
+  border:1px solid white;
+}
+/* .borb{
+  border-bottom:0.9px solid grey;
+} */
+.acti:hover{
+  background-color:white;
+  color:black;
+}
+@media only screen and (max-width: 640px) {
+  a.active {
+    /* color: red;
+    border-top:1px solid #303030; */
+    color-background:black;
+    color:red;
+  }
+  
+}
+
